@@ -1,0 +1,15 @@
+{
+  "name": "eif508-tarea1",
+  "version": "1.0.0",
+  "description": "API REST de conversion de unidades (distancia, temperatura, peso) usando Netlify Functions",
+  "main": "index.js",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

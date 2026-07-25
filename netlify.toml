@@ -1,0 +1,23 @@
+[build]
+  functions = "netlify/functions"
+  publish = "public"
+
+# Redirige /api/convert-distance -> /.netlify/functions/convert-distance
+# Los query params (?value=&from=&to=) se preservan automaticamente.
+[[redirects]]
+  from = "/api/convert-distance"
+  to = "/.netlify/functions/convert-distance"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/convert-temperature"
+  to = "/.netlify/functions/convert-temperature"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/convert-weight"
+  to = "/.netlify/functions/convert-weight"
+  status = 200
+  force = true
